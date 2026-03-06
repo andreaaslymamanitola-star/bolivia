@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Pagina de Deportes </title>
+<style>
+body{
+    margin:0;
+    text-align:center;
+    color:white;
+    font-family:Arial;
+    font-size:80px;
+    background-color:palegreen;
+}
+.menu{
+    background-color:darkgreen;
+    padding:20px;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+
+.boton{
+    padding:10px 20px;
+    margin:5px;
+    font-size:18px;
+    background-color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:red;
+    color:white;
+}
+
+.seccion{
+   padding:60px;
+   color:white;
+}
+/* FORMULARIO */
+.formulario{
+    background-color:white;
+    color:black;
+    width:60%;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+}
+
+.formulario input,
+.formulario textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid gray;
+    font-size:16px;
+}
+
+.boton-enviar{
+    background-color:green;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.boton-enviar:hover{
+    background-color:darkgreen;
+}
+
+.boton-whatsapp{
+    background-color:#25D366;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.boton-whatsapp:hover{
+    background-color:#128C7E;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="menu">
+    <a href="#inicio"> <button class="boton">INICIO</button></a>
+    <a href="#historia"><button class="boton">HISTORIA</button></a>
+    <a href="#videos"><button class="boton">VIDEOS</button></a>
+    <a href="#mapa"><button class="boton">MAPA</button></a>
+    <a href="#contactanos"><button class="boton">CONTACTANOS</button></a>
+</div>
+
+<div id="inicio" class="seccion">
+   <h2 style=color:cadetblue;>Página de Futbol</h2>
+<img src="pppp.avif" width="900">
+</div>
+
+<div id="historia" class="seccion">
+   <h2 style=color:teal;>Historia del Futbol</h2>
+   <p style="font-size:35px;text-align:justify;"> El fútbol, tal como lo conocemos hoy, es el resultado de una larga evolución histórica. Aunque su forma moderna nació en el siglo XIX, sus raíces se remontan a civilizaciones antiguas que ya practicaban juegos con pelota.
+
+En la antigua China existía el cujo, un juego militar que consistía en patear una pelota de cuero hacia una red. En Mesoamérica, los pueblos originarios practicaban el juego de pelota con significados rituales. En Europa medieval también se jugaban versiones rudimentarias, muchas veces violentas y sin reglas claras, donde pueblos enteros participaban intentando llevar una pelota de un lugar a otro.
+
+El fútbol moderno comenzó a tomar forma en Inglaterra durante el siglo XIX. En 1863 se fundó la The Football Association en Londres, estableciendo reglas oficiales que diferenciaron el fútbol del rugby. A partir de ese momento, el deporte empezó a organizarse y expandirse rápidamente por Europa y el mundo gracias al comercio, los estudiantes y los trabajadores británicos.
+
+En 1904 se creó la FIFA (Federación Internacional de Fútbol Asociación), encargada de regular el fútbol a nivel mundial. En 1930 se celebró el primer Mundial en Uruguay, marcando el inicio de la competencia más importante del planeta.
+
+Con el paso del tiempo, el fútbol se convirtió en el deporte más popular del mundo. Grandes figuras como Pelé, Diego Maradona y Lionel Messi dejaron huella con su talento y ayudaron a que millones de personas se apasionaran por este juego.
+
+Hoy en día, el fútbol no solo es un deporte, sino un fenómeno cultural que une continentes, genera identidad y despierta emociones intensas. Desde una cancha de barrio hasta un estadio mundialista, el fútbol sigue siendo un lenguaje universal que conecta a las personas sin importar su idioma o país. 
+</p>
+</div>
+
+<div id="videos" class="seccion">
+   <h2>Videos de Futbol</h2>
+<video with="800"controls>
+<source src ="imagen1.mp4" type="video/mp4">
+</video>
+</div>
+
+<div id="mapa" class="seccion">
+   <h2>Mapa del Stadium de Oruro</h2>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1945438.0749745555!2d-68.00954902055038!3d-17.759534755770684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e2ba0e840893b7%3A0x6474b15e4ad536d1!2sEstadio%20Ol%C3%ADmpico%20Jes%C3%BAs%20Bermudez!5e0!3m2!1ses!2sbo!4v1772802006668!5m2!1ses!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+<div id="contactanos" class="seccion">
+   <h2>Mandanos mensaje</h2>
+<div class="formulario">
+    <label>Nombre:</label>
+    <input type="text" id="nombre" placeholder="Ingrese su nombre">
+
+    <label>Correo electrónico:</label>
+    <input type="email" id="correo" placeholder="Ingrese su correo">
+
+    <label>Mensaje:</label>
+    <textarea rows="5" id="mensaje" placeholder="Escriba su mensaje aquí..."></textarea>
+
+    <button class="boton-enviar" onclick="enviarCorreo()">Enviar al Correo</button>
+    <br>
+    <button class="boton-whatsapp" onclick="enviarWhatsApp()">Enviar por WhatsApp</button>
+</div>
+
+<script>
+function enviarWhatsApp(){
+    var nombre = document.getElementById("nombre").value;
+    var mensaje = document.getElementById("mensaje").value;
+    var texto = "Hola, soy " + nombre + ". " + mensaje;
+    var numero = "+59178606168"; // CAMBIA POR TU NÚMERO
+    var url = "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+    window.open(url, "_blank");
+}
+
+function enviarCorreo(){
+    var nombre = document.getElementById("nombre").value;
+    var correo = document.getElementById("correo").value;
+    var mensaje = document.getElementById("mensaje").value;
+    var destinatario = "tucorreo@gmail.com"; // CAMBIA POR TU CORREO
+    var asunto = "Mensaje desde página Oruro";
+    var cuerpo = "Nombre: " + nombre + "\n";
+    cuerpo += "Correo: " + correo + "\n\n";
+    cuerpo += "Mensaje: " + mensaje;
+
+    var url = "https://mail.google.com/mail/?view=cm&fs=1&to=" 
+        + destinatario
+        + "&su=" + encodeURIComponent(asunto)
+        + "&body=" + encodeURIComponent(cuerpo);
+
+    window.open(url, "_blank");
+}
+</script>
+</div>
+
+</body>
+</html>					
